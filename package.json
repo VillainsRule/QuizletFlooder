@@ -1,0 +1,12 @@
+{
+    "name": "quizletflooder",
+    "main": "src/main.ts",
+    "devDependencies": {
+        "@types/bun": "^1.3.14",
+        "@types/ws": "^8.18.1"
+    },
+    "dependencies": {
+        "enquirer": "^2.4.1",
+        "ws": "^8.21.0"
+    }
+}
